@@ -267,8 +267,6 @@ This project is for educational purposes as part of the React Animation course.
 
 <div align="center">
 
-**Made with ❤️ by [@pedrotechnologies](https://youtube.com/@pedrotechnologies)**
-
 [Subscribe on YouTube](https://youtube.com/@pedrotechnologies) • [Visit WebDevUltra](https://webdevultra.com)
 
 </div>
