@@ -78,7 +78,7 @@ function HomePage() {
   return (
     <>
       <h2>Home</h2>
-      <p>Welcome! Switch between pages to see the transition.</p>
+      <p>Welcome! Switch between pages to see the transition. Anshu</p>
     </>
   );
 }
@@ -87,7 +87,7 @@ function AboutPage() {
   return (
     <>
       <h2>About</h2>
-      <p>Welcome! Switch between pages to see the transition.</p>
+      <p>Welcome! Switch between pages to see the transition. Anshu</p>
     </>
   );
 }
@@ -96,7 +96,7 @@ function ContactPage() {
   return (
     <>
       <h2>Contact</h2>
-      <p>Welcome! Switch between pages to see the transition.</p>
+      <p>Welcome! Switch between pages to see the transition. Anshu</p>
     </>
   );
 }
